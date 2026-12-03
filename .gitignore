@@ -1,0 +1,134 @@
+# --- Python bytecode & extensions ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# --- Packaging / build ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Tests, coverage, linters, type checkers ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.cache
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Environment files (keep templates) ---
+.env
+.env.*
+.envrc
+!.env.example
+!.env.*.example
+
+# --- Secrets, keys, cloud credentials ---
+# Never commit live keys. Put placeholders only in *.example files.
+*.pem
+*.p12
+*.pfx
+*.p8
+*.png
+*.pdf
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.private.key
+.pypirc
+.netrc
+.npmrc
+.streamlit/secrets.toml
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+*-credentials.json
+client_secret*.json
+service-account*.json
+hf_token
+.hf_token
+.huggingface/
+.aws/
+.azure/
+.gcloud/
+google-credentials.json
+application_default_credentials.json
+
+# --- Local runtime / generated search artifacts ---
+*.log
+*.pid
+*.pkl
+*.npy
+.qdrant/
+*.index
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+
+# --- Dense vector cache (spec/004) ---
+# Cached document vectors are regenerable artifacts namespaced by embedding
+# model. Never commit: model namespaces change, vectors are derived data.
+cache/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+tempCodeRunnerFile.py
+
+# --- ITTS generated eval (added; not in your original) ---
+eval/runs/
+eval/plots/*.png
+eval/plots/*.pdf
+eval/plots/*.svg
+
+# --- ITTS experiment results (spec/003) ---
+# results/ holds per-run metrics; the canonical exp1 path is
+# results/exp1_bm25s/metrics.csv (gitignored artifact, ADR-011 repo policy).
+results/
+
+# --- Cursor local debug (added) ---
+.cursor/debug.log

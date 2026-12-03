@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6472"/>
+    </marker>
+    <style>
+      .t{font-size:15px;font-weight:600;fill:#1f2328}
+      .ts{font-size:13px;font-weight:600;fill:#1f2328}
+      .s{font-size:12px;fill:#57606a}
+      .l{font-size:11.5px;fill:#57606a;font-style:italic}
+      .h{font-size:12px;font-weight:700;fill:#57606a;letter-spacing:.08em}
+      .k{font-size:10.5px;font-weight:700;letter-spacing:.06em}
+      .ln{stroke:#5b6472;stroke-width:1.6;fill:none;marker-end:url(#a)}
+      .dl{stroke:#8c959f;stroke-width:1.4;fill:none;stroke-dasharray:5 4;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1100" height="640" fill="#ffffff"/>
+
+  <text x="30" y="34" class="h">ONLINE · SEARCH KERNEL (POST /search)</text>
+
+  <!-- Prompt -->
+  <rect x="30" y="60" width="150" height="190" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="105" y="90" text-anchor="middle" class="t">Traveller</text>
+  <text x="105" y="108" text-anchor="middle" class="t">prompt</text>
+  <text x="105" y="134" text-anchor="middle" class="s">natural language</text>
+  <text x="105" y="150" text-anchor="middle" class="s">via Travel Concierge</text>
+  <text x="105" y="166" text-anchor="middle" class="s">chat</text>
+  <text x="105" y="204" text-anchor="middle" class="l">"hippy, foodie</text>
+  <text x="105" y="220" text-anchor="middle" class="l">weekend in October,</text>
+  <text x="105" y="236" text-anchor="middle" class="l">max €500"</text>
+
+  <!-- Step A -->
+  <rect x="210" y="60" width="190" height="190" rx="10" fill="#eef4ff" stroke="#4a7bd0" stroke-width="1.5"/>
+  <text x="222" y="82" class="k" fill="#4a7bd0">STEP A</text>
+  <text x="222" y="104" class="t">Query understanding</text>
+  <text x="222" y="130" class="ts">Hard slots</text>
+  <text x="222" y="146" class="s">dates, money, party size,</text>
+  <text x="222" y="161" class="s">destinations, amenities</text>
+  <text x="222" y="176" class="s">Duckling + FlashText</text>
+  <text x="222" y="202" class="ts">Vibe intent + rewrite</text>
+  <text x="222" y="218" class="s">HyDE · gpt-oss-20b</text>
+  <text x="222" y="234" class="s">toggleable</text>
+  <path d="M180 155 H206" class="ln"/>
+
+  <!-- Stage 1 -->
+  <rect x="430" y="60" width="190" height="190" rx="10" fill="#fff6e5" stroke="#c98a12" stroke-width="1.5"/>
+  <text x="442" y="82" class="k" fill="#b07408">STAGE 1</text>
+  <text x="442" y="104" class="t">Deterministic</text>
+  <text x="442" y="122" class="t">hard filters</text>
+  <text x="442" y="148" class="s">availability · min/max stay</text>
+  <text x="442" y="164" class="s">CTA/CTD · occupancy</text>
+  <text x="442" y="180" class="s">destination · amenities</text>
+  <text x="442" y="196" class="s">budget cap (≤10% over)</text>
+  <text x="442" y="226" class="l">pure Python, no models</text>
+  <path d="M400 155 H426" class="ln"/>
+
+  <!-- Stage 2 -->
+  <rect x="650" y="60" width="210" height="190" rx="10" fill="#eef8f1" stroke="#2f8f57" stroke-width="1.5"/>
+  <text x="662" y="82" class="k" fill="#2f8f57">STAGE 2</text>
+  <text x="662" y="104" class="t">Hybrid retrieval</text>
+  <rect x="664" y="116" width="182" height="40" rx="7" fill="#ffffff" stroke="#2f8f57"/>
+  <text x="755" y="133" text-anchor="middle" class="ts">Lexical · BM25S</text>
+  <text x="755" y="148" text-anchor="middle" class="s">exact terms</text>
+  <rect x="664" y="162" width="182" height="40" rx="7" fill="#ffffff" stroke="#2f8f57"/>
+  <text x="755" y="179" text-anchor="middle" class="ts">Dense · BAAI/bge-m3</text>
+  <text x="755" y="194" text-anchor="middle" class="s">meaning, paraphrase</text>
+  <text x="755" y="226" text-anchor="middle" class="ts">↓ RRF fusion (c=60)</text>
+  <text x="755" y="242" text-anchor="middle" class="l">Stage 1 survivors only</text>
+  <path d="M620 155 H646" class="ln"/>
+  
+
+  <!-- Stage 3 -->
+  <rect x="890" y="60" width="180" height="110" rx="10" fill="#f3efff" stroke="#7a5cc4" stroke-width="1.5"/>
+  <text x="902" y="82" class="k" fill="#7a5cc4">STAGE 3</text>
+  <text x="902" y="104" class="t">Rerank</text>
+  <text x="902" y="128" class="s">pass-through today</text>
+  <text x="902" y="144" class="s">cross-encoder / late</text>
+  <text x="902" y="160" class="s">interaction (Exp 5)</text>
+  <path d="M860 115 H886" class="ln"/>
+
+  <!-- Results -->
+  <rect x="890" y="190" width="180" height="90" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="980" y="216" text-anchor="middle" class="t">Results</text>
+  <text x="980" y="238" text-anchor="middle" class="s">valid price + availability</text>
+  <text x="980" y="254" text-anchor="middle" class="s">+ telemetry: keywords,</text>
+  <text x="980" y="270" text-anchor="middle" class="s">intent, ranking reasons</text>
+  <path d="M980 170 V186" class="ln"/>
+
+  <!-- Data -->
+  <rect x="430" y="290" width="430" height="90" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="446" y="312" class="h">SYNTHETIC CORPUS · MALLORCA &amp; IBIZA</text>
+  <rect x="446" y="322" width="190" height="46" rx="7" fill="#ffffff" stroke="#c98a12"/>
+  <text x="541" y="341" text-anchor="middle" class="ts">Inventory &amp; rates</text>
+  <text x="541" y="357" text-anchor="middle" class="s">availability, sales rules</text>
+  <rect x="654" y="322" width="190" height="46" rx="7" fill="#ffffff" stroke="#2f8f57"/>
+  <text x="749" y="341" text-anchor="middle" class="ts">Text index</text>
+  <text x="749" y="357" text-anchor="middle" class="s">description + reviews only</text>
+  <path d="M541 290 V254" class="dl"/>
+  <path d="M749 290 V254" class="dl"/>
+
+  <!-- Offline -->
+  <line x1="30" y1="420" x2="1070" y2="420" stroke="#d0d7de" stroke-width="1"/>
+  <text x="30" y="452" class="h">OFFLINE · DECIDING WHAT SHIPS</text>
+
+  <rect x="30" y="472" width="200" height="90" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+  <text x="130" y="500" text-anchor="middle" class="t">Experiment config</text>
+  <text x="130" y="522" text-anchor="middle" class="s">versioned YAML: each</text>
+  <text x="130" y="538" text-anchor="middle" class="s">stage on / off</text>
+
+  <rect x="270" y="472" width="230" height="90" rx="10" fill="#eef4ff" stroke="#4a7bd0" stroke-width="1.5"/>
+  <text x="385" y="500" text-anchor="middle" class="t">Evaluation harness</text>
+  <text x="385" y="522" text-anchor="middle" class="s">shared queries + qrels</text>
+  <text x="385" y="538" text-anchor="middle" class="s">frozen 43-column results</text>
+  <path d="M230 517 H266" class="ln"/>
+
+  <rect x="540" y="472" width="260" height="90" rx="10" fill="#eef8f1" stroke="#2f8f57" stroke-width="1.5"/>
+  <text x="670" y="500" text-anchor="middle" class="t">Metrics</text>
+  <text x="670" y="522" text-anchor="middle" class="s">nDCG@10 (primary) · Recall@10</text>
+  <text x="670" y="538" text-anchor="middle" class="s">MRR · 1/Ratio@10 · latency</text>
+  <path d="M500 517 H536" class="ln"/>
+
+  <rect x="840" y="472" width="230" height="90" rx="10" fill="#fff6e5" stroke="#c98a12" stroke-width="1.5"/>
+  <text x="955" y="500" text-anchor="middle" class="t">Ship / don't ship</text>
+  <text x="955" y="522" text-anchor="middle" class="s">vs. baseline, plus quality</text>
+  <text x="955" y="538" text-anchor="middle" class="s">vs. latency Pareto</text>
+  <path d="M800 517 H836" class="ln"/>
+  <path d="M955 472 V284" class="dl"/>
+  <text x="965" y="400" class="l">gates every</text>
+  <text x="965" y="415" class="l">pipeline change</text>
+
+  <text x="30" y="612" class="s">ITTS · Inspirational and Trustable Travel Search · deterministic filters + hybrid retrieval</text>
+</svg>
